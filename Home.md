@@ -10,7 +10,8 @@ Click on one of the questions below and this page will jump down to an answer!
 
 ### What is Python and what is Django?
 
-Python is a programming language, which allows us to calculate things or show text on the screen, like:   
+Python is a programming language, which allows us to calculate things or show text on the screen,   
+like this:   
 `x=5`   
 `x+2`   
 `result: 7`   
@@ -18,7 +19,7 @@ Python is a programming language, which allows us to calculate things or show te
 `print("hello")`   
 `result: hello`
 
-Django is a web framework written in the python programming language.   
+and Django is a web framework _written_ in the python programming language.   
 It provides a lot of modules which we can use to make websites. It's fun.
 
 
