@@ -1,6 +1,26 @@
 **Welcome to the django-girls-help wiki!**
 
-* What is python and what is django?
+Click on one of the questions and this page will jump down to an answer!
+
+* What is Python and what is Django?
+* What is a virtualenv (virtual environment)?
+* What is pythonanywhere?
+* What is Git?
+
+
+### What is Python and what is Django?
+
+Python is a programming language, which allows us to calculate things or show text on the screen, like:   
+`x=5`   
+`x+2`   
+`result: 7`   
+
+`print("hello")`   
+`result: hello`
+
+Django is a web framework written in the python programming language.   
+It provides a lot of modules which we can use to make websites. It's fun.
+
 
 ### What is a virtualenv (virtual environment)?
 
@@ -19,9 +39,10 @@ And we could switch between virtual environments to harness all the things and v
 particular virtual environment.   
 **A virtual environment is optional** for developers, but it keeps things isolated and tidy for all of your projects.
 
+### What is pythonanywhere?
+
+### What is Git?
 
 
-* What is pythonanywhere?
-
-A more detailed video on how to install python 3 on OS X
+A more detailed video explaining how to download and install python 3 on OS X and how to get a plain text editor:   
 https://www.youtube.com/watch?v=fE18YOaFax8
