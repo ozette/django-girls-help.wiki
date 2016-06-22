@@ -3,7 +3,7 @@
 Click on one of the questions and this page will jump down to an answer!
 
 * What is Python and what is Django?
-* What is a virtualenv (virtual environment)?
+* [What is a virtualenv (virtual environment)?](https://github.com/ozette/django-girls-help/wiki#what-is-a-virtualenv-virtual-environment)
 * What is pythonanywhere?
 * What is Git?
 
