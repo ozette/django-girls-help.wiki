@@ -5,7 +5,7 @@ Click on one of the questions below and this page will jump down to an answer!
 * [What is Python and what is Django?](https://github.com/ozette/django-girls-help/wiki#what-is-python-and-what-is-django)
 * [What is a virtualenv (virtual environment)?](https://github.com/ozette/django-girls-help/wiki#what-is-a-virtualenv-virtual-environment)
 * [What is pythonanywhere?](https://github.com/ozette/django-girls-help/wiki#what-is-pythonanywhere)
-* What is Git?
+* [What is Git?](https://github.com/ozette/django-girls-help/wiki#what-is-git)
 
 
 ### What is Python and what is Django?
@@ -50,7 +50,7 @@ The pythonanywhere team is kind enough to host our text files with python code i
 
 ### What is Git?
 
-Git is software which allows us to share software with online services such as this website (Github) and it can keep   
+Git is software which allows us to share software with online services such as this website (Github) and it can keep
 track of changes we make in our text files. 
 
 
