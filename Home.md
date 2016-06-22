@@ -40,11 +40,13 @@ And we could switch between virtual environments to harness all the things and v
 particular virtual environment.   
 **A virtual environment is optional** for developers, but it keeps things isolated and tidy for all of your projects.
 
+
 ### What is pythonanywhere?
 
 Pythonanywhere is an online web service which allows us to deploy things we make in python for the world to see.
-If you make a website on your computer other people can not reach it yet because it is not online.
+If you make a website on your computer other people can not reach it yet because it is not online.   
 The pythonanywhere team is kind enough to host our text files with python code in it, and they're always online!
+
 
 ### What is Git?
 
