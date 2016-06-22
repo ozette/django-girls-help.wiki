@@ -42,8 +42,19 @@ particular virtual environment.
 
 ### What is pythonanywhere?
 
+Pythonanywhere is an online web service which allows us to deploy things we make in python for the world to see.
+If you make a website on your computer other people can not reach it yet because it is not online.
+The pythonanywhere team is kind enough to host our text files with python code in it, and they're always online!
+
 ### What is Git?
 
+Git is software which allows us to share software with online services such as this website (Github) and it can keep   
+track of changes we make in our text files. 
 
-A more detailed video explaining how to download and install python 3 on OS X and how to get a plain text editor:   
+
+***
+
+**Other useful links**
+
+* A more detailed video explaining how to download and install python 3 on OS X and how to get a plain text editor
 https://www.youtube.com/watch?v=fE18YOaFax8
