@@ -22,3 +22,6 @@ particular virtual environment.
 
 
 * What is pythonanywhere?
+
+A more detailed video on how to install python 3 on OS X
+https://www.youtube.com/watch?v=fE18YOaFax8
